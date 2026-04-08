@@ -60,7 +60,9 @@ Built Encoder-Decoder Transformers from the ground up in **PyTorch** to master i
 
 #### 🤖 [Managing To-Do lists using Django, HTML](https://github.com/Hrushi-E/TO_DO_Lists_Using_Django)
 
-A simple webapp where users can maintain Tasks and SubTasks in this website.
+A simple web app where users can maintain Tasks and subtasks on this website.
+
+### And more...
 
 ### 📫 Connect with Me
 
